@@ -2,6 +2,7 @@
 CONDITIONAL LINKS
 Shuqing : HIDEROOM : GATE_LF_SU 
 Shuqing : GATE_LF_SU : LF_A14 : DISCONNECTED
+
 // Replace normal Outskirts gate with SWExit gate
 Shuqing : LF_C01 : GATE_LF_RWS : DISCONNECTED
 Shuqing : GATE_LF_RWS : LF_C01 : LF_A14
@@ -34,6 +35,7 @@ Shuqing : HIDEROOM : LF_S04
 Shuqing : GATE_LF_SB : LF_C03 : DISCONNECTED
 Shuqing : LF_C03 : GATE_LF_SB : DISCONNECTED
 
+
 // im tooo laaazy to recolor all the other rooms sooo... bweeh.
 Shuqing : LF_C01 : LF_B02 : DISCONNECTED
 Shuqing : LF_B02 : LF_C01 : DISCONNECTED
@@ -44,5 +46,22 @@ Shuqing : HIDEROOM : LF_M04
 Shuqing : HIDEROOM : LF_M05
 Shuqing : HIDEROOM : LF_S04
 Shuqing : HIDEROOM : LF_J01
+
+//Shuqing special path...
+Shuqing : LF_D06 : LF_D09 : LF_D09SHUQ
+Shuqing : LF_D09 : LF_D06 : DISCONNECTED
+Shuqing : LF_D09SHUQ : 1 : LF_D06
+Shuqing : LF_D07 : LF_D09 : DISCONNECTED
+Shuqing : LF_D09 : LF_D07 : DISCONNECTED
+Shuqing : LF_D09SHUQ : 2 : LF_D07
+
+Shuqing : EXCLUSIVEROOM : LF_D09SHUQ
+Shuqing : HIDEROOM : LF_D09
 END CONDITIONAL LINKS
+
+ROOMS
+// for some reason, adding these bugs out the dev map.
+LF_D09SHUQ : LF_SHUQPATH1, DISCONNECTED, DISCONNECTED
+LF_SHUQPATH1 : LF_D09SHUQ
+END ROOMS
 [ENDMERGE]
