@@ -51,7 +51,7 @@ Shuqing : HIDEROOM : LF_J01
 Shuqing : LF_D06 : LF_D09 : LF_D09SHUQ
 Shuqing : LF_D09 : LF_D06 : DISCONNECTED
 Shuqing : LF_D09SHUQ : 1 : LF_D06
-Shuqing : LF_D07 : LF_D09 : DISCONNECTED
+Shuqing : LF_D07 : LF_D09 : LF_D09SHUQ
 Shuqing : LF_D09 : LF_D07 : DISCONNECTED
 Shuqing : LF_D09SHUQ : 2 : LF_D07
 
