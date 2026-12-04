@@ -4,8 +4,9 @@ Shuqing : HIDEROOM : GATE_LF_SU
 Shuqing : GATE_LF_SU : LF_A14 : DISCONNECTED
 
 // Replace normal Outskirts gate with SWExit gate
-Shuqing : LF_C01 : GATE_LF_RWS : DISCONNECTED
-Shuqing : GATE_LF_RWS : LF_C01 : LF_A14
+// 4/12/26: ok so the mod got updated???????? and the old gate entrance got swapped????????
+Shuqing : LF_B05 : GATE_LF_RWS : DISCONNECTED
+Shuqing : GATE_LF_RWS : LF_B05 : LF_A14
 Shuqing : LF_A14 : GATE_LF_SU : GATE_LF_RWS
 
 
