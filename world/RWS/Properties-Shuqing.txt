@@ -1,0 +1,19 @@
+overseersSpawnChance: 0.1
+overseersMin: 0
+overseersMax: 1
+Room Setting Templates: inside, outside, ruins
+Subregion: Retaining Wall
+Subregion: Outher Outskirs
+Subregion: Dried-out pier
+Subregion: Ventilation
+Subregion: Detached Suburb
+Subregion: RetainingWall
+Subregion: OutherOutskirs
+Subregion: Column of Spiritualism
+Subregion: Ancient Channel Caves
+Subregion: Suburban Industrial
+Subregion: Deserted Train Station
+Subregion: Eternity River
+Subregion: Crash Zone
+Subregion: Other Side of Lake
+Room_Attr: rws_A6Gate: TrainLizard-Forbidden,MotherSpider-Forbidden,Yeek-Forbidden,ScavengerElite-Forbidden,EelLizard-Forbidden,JungleLeech-Forbidden,ZoopLizard-Forbidden,AquaCenti-Forbidden,MirosVulture-Forbidden,TerrorLongLegs-Forbidden,Inspector-Forbidden,SpitLizard-Forbidden,Overseer-Forbidden,BigEel-Forbidden,JetFish-Forbidden,SmallNeedleWorm-Forbidden,BigNeedleWorm-Forbidden,DropBug-Forbidden,BigSpider-Forbidden,SpitterSpider-Forbidden,MirosBird-Forbidden,Deer-Forbidden,Eggbug-Forbidden,DaddyLongLegs-Forbidden,BrotherLongLegs-Forbidden,Spider-Forbidden,LanternMouse-Forbidden,Hazer-Forbidden,TubeWorm-Forbidden,Centiwing-Forbidden,RedCentipede-Forbidden,Centipede-Forbidden,SeaLeech-Forbidden,PoleMimic-Forbidden,TentaclePlant-Forbidden,Scavenger-Forbidden,Vulture-Forbidden,KingVulture-Forbidden,SmallCentipede-Forbidden,Leech-Forbidden,Snail-Forbidden,CicadaB-Forbidden,CicadaA-Forbidden,Cicada-Forbidden,RedLizard-Forbidden,Salamander-Forbidden,GreenLizard-Forbidden,PinkLizard-Forbidden,BlueLizard-Forbidden,WhiteLizard-Forbidden,BlackLizard-Forbidden,YellowLizard-Forbidden,CyanLizard-Forbidden,
