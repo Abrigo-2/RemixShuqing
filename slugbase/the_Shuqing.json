@@ -38,6 +38,7 @@
 		"cycle_length_max": 14.1,
 
 		"karma":4,
+		"karma_cap":6,
 
 		"auto_grab_batflies":true,
 		"food_min": 7,

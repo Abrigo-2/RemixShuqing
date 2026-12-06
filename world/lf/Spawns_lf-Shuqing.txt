@@ -1,4 +1,4 @@
-OFFSCREEN : 0-Vulture-2, 0-KingVulture, 0-Scavenger-9
+OFFSCREEN : 0-Vulture-3, 0-KingVulture, 0-Scavenger-9
 
 LF_C02 : 6-Caramel, 6-Strawberry, 3-CicadaA-2
 LF_D08 : 6-Mimic-{13}, 2-Mimic-{10}, 4-Mimic-{15}, 7-Cyan-1, 8-Cyan-2
