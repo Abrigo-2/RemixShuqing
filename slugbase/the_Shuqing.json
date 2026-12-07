@@ -37,7 +37,7 @@
 		"cycle_length_min": 8.2,
 		"cycle_length_max": 14.1,
 
-		"karma":4,
+		"karma":2,
 		"karma_cap":6,
 
 		"auto_grab_batflies":true,
