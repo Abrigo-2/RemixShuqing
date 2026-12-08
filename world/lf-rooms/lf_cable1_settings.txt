@@ -1,0 +1,4 @@
+DangerType: Rain
+RainIntensity: 0.5760869
+RumbleIntensity: 0.4782609
+FadePalette: 1, 1, 0.8804348, 0.4695652, 0.1760869, 0.01304345

@@ -10,11 +10,43 @@ Shuqing : HIDEROOM : RWS_A2Gate
 Shuqing : RWS_A2Gate : RWS_AME18 : DISCONNECTED
 Shuqing : RWS_AME18 : RWS_A2Gate : DISCONNECTED
 
-// ending room!
-Shuqing : HIDEROOM : RWS_emhillshelt3
-Shuqing : RWS_emhillshelt3 : RWS_A6Gate : DISCONNECTED
-Shuqing : RWS_A6Gate : RWS_riv20 : DISCONNECTED
-Shuqing : RWS_A6Gate : RWS_emhillshelt3 : RWS_riv20
+// lead player into ancient channel caves, then force them out through a dead end.
+Shuqing : rws_AME12 : rws_AME14 : DISCONNECTED
+Shuqing : rws_AME14 : rws_AME12 : DISCONNECTED
 
+// skip crash site subregion....bleh....
+Shuqing : rws_riv6 : rws_SA1 : rws_riv7
+Shuqing : rws_SA1 : rws_riv6 : DISCONNECTED
+Shuqing : rws_riv7 : rws_SA12 : rws_riv6
+Shuqing : rws_SA12 : rws_riv7 : DISCONNECTED
+
+// make the ending rooms harder
+Shuqing : rws_riv21 : rws_riv20 : DISCONNECTED
+Shuqing : rws_riv20 : rws_riv21 : DISCONNECTED
+
+// ending rooms!
+Shuqing : HIDEROOM : RWS_emhillshelt3
+Shuqing : HIDEROOM : RWS_A6Gate
+Shuqing : RWS_A6Gate : RWS_emhillshelt3 : DISCONNECTED
+Shuqing : RWS_emhillshelt3 : RWS_A6Gate : DISCONNECTED
+
+Shuqing : RWS_A6Gate : RWS_riv20 : DISCONNECTED
+Shuqing : RWS_riv20 : RWS_A6Gate : RWS_shuqend
+Shuqing : RWS_shuqend : 1 : RWS_riv20
+Shuqing : RWS_shuqend : 2 : RWS_lizai
+
+Shuqing : EXCLUSIVEROOM : RWS_shuqend
+Shuqing : EXCLUSIVEROOM : RWS_lizai
+Shuqing : EXCLUSIVEROOM : GATE_RWS_LF
 END CONDITIONAL LINKS
+
+ROOMS
+RWS_shuqend : DISCONNECTED, DISCONNECTED, DISCONNECTED
+GATE_RWS_LF : RWS_lizai, DISCONNECTED : GATE
+RWS_lizai : RWS_shuqend, GATE_RWS_LF
+END ROOMS
+
+CREATURES
+RWS_lizai : 2-CyanLizard-{Ignorecycle}-{Mean:-0.9}
+END CREATURES
 [ENDMERGE]

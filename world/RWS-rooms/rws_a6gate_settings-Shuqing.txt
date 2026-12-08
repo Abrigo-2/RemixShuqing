@@ -1,4 +1,0 @@
-Template: rws_settingstemplate_outside
-EffectColorB: 2
-PlacedObjects: LightSource><-154.0393><675.4735><1~Environment~495.175~-391.6177~50~86.60254~1~0~None~0~0, LightSource><569.6739><255.799><1~Environment~-61.18542~147.6677~341.6979~319.847~1~0~None~0~0, LightSource><381.1671><254.6921><1~Environment~-13.5177~175.4146~190.1573~344.7359~1~0~None~0~0, 
-FadePalette: 29, 0.4175952

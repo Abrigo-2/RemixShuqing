@@ -1,9 +1,9 @@
 [MERGE]
 CONDITIONAL LINKS
-Shuqing : HIDEROOM : GATE_LF_SU 
-Shuqing : GATE_LF_SU : LF_A14 : DISCONNECTED
-
 // Replace normal Outskirts gate with SWExit gate
+Shuqing : GATE_LF_SU : LF_A14 : LF_shuqpath2
+Shuqing : LF_shuqpath2 : 1 : GATE_LF_SU
+
 // 4/12/26: ok so the mod got updated???????? and the old gate entrance got swapped????????
 Shuqing : LF_B05 : GATE_LF_RWS : DISCONNECTED
 Shuqing : GATE_LF_RWS : LF_B05 : LF_A14
@@ -56,13 +56,29 @@ Shuqing : LF_D07 : LF_D09 : LF_D09SHUQ
 Shuqing : LF_D09 : LF_D07 : DISCONNECTED
 Shuqing : LF_D09SHUQ : 2 : LF_D07
 
-Shuqing : EXCLUSIVEROOM : LF_D09SHUQ
+Shuqing : LF_C01 : 1 : LF_shuqpath2
+Shuqing : LF_shuqpath2 : 2 : LF_C01
+
 Shuqing : HIDEROOM : LF_D09
+Shuqing : EXCLUSIVEROOM : LF_D09SHUQ
+Shuqing : EXCLUSIVEROOM : LF_SHUQPATH1
+Shuqing : EXCLUSIVEROOM : LF_shuqpath2
+Shuqing : EXCLUSIVEROOM : GATE_RWS_LF
+Shuqing : EXCLUSIVEROOM : LF_cable0
+Shuqing : EXCLUSIVEROOM : LF_cable1
+Shuqing : EXCLUSIVEROOM : LF_S10
 END CONDITIONAL LINKS
 
 ROOMS
-// for some reason, adding these bugs out the dev map.
 LF_D09SHUQ : LF_SHUQPATH1, DISCONNECTED, DISCONNECTED
-LF_SHUQPATH1 : DISCONNECTED, LF_D09SHUQ
+LF_SHUQPATH1 : LF_shuqpath2, LF_D09SHUQ
+LF_shuqpath2 : LF_cable1, DISCONNECTED, LF_SHUQPATH1, DISCONNECTED
+
+LF_S10 : LF_cable0 : SHELTER
+GATE_RWS_LF : DISCONNECTED, LF_cable0 : GATE
+LF_cable0 : LF_S10, GATE_RWS_LF, LF_cable1
+LF_cable1 : LF_cable0, LF_shuqpath2
+
+LF_C01 : LF_B03, DISCONNECTED, LF_B02
 END ROOMS
 [ENDMERGE]

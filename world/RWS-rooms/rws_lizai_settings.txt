@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0
+Grime: 0
+Palette: 1
+EffectColorB: 11
+PlacedObjects: LightSource><679.3669><485.7227><0.4973383~EffectColor2~-31.3042~57.33337~50~86.60254~0~1~Flash~0.5335906~0, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw 31 - sub sub sub<eA>vol<eB>0.2304011<eA>prio<eB>0.4149342<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>2<eA>rest<eB>0<eA>fadeIn<eB>51.03906<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>1<eA>stopAtGate<eB>1<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>698.2576<tB>269.9011<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>480.317<tB>64.38994<tA>handlePos<tB>-332.0335<tB>16.55577, 
+FadePalette: 11, 0
+WetTerrain: OFF

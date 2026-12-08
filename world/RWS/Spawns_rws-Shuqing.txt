@@ -1,6 +1,8 @@
 OFFSCREEN : 0-Vulture-4, 0-KingVulture, 0-Scavenger-15, 0-ScavengerElite-4, 0-Cicada-10, 0-SmallNeedleWorm-10
 
 // Lizards...
+RWS_lizai : 2-CyanLizard-{Ignorecycle}-{Mean:-0.9}
+
 RWS_train6 : 3-BlueLizard-{Mean:-0.3} 
 RWS_train6 : 4-ZoopLizard
 RWS_train6 : 5-ZoopLizard-2
@@ -129,9 +131,9 @@ RWS_riv8 : 3-ZoopLizard-2
 RWS_riv16 : 8-WhiteLizard
 RWS_riv14 : 4-ZoopLizard
 RWS_riv17 : 5-CyanLizard
-RWS_riv10 : 2-SpitLizard-{Mean:0.2}
-RWS_riv10 : 3-CyanLizard, SpitLizard-2-{Mean:0.8}
-RWS_riv10 : 4-SpitLizard-{Mean:0.8}, CyanLizard
+RWS_riv10 : 2-SpitLizard-2-{Mean:0.3}, CyanLizard-2
+RWS_riv10 : 3-SpitLizard-2-{Mean:0.8}, CyanLizard
+RWS_riv10 : 4-SpitLizard-2-{Mean:0.8}, CyanLizard-{Mean:0.3}
 
 
 // Other critters...
