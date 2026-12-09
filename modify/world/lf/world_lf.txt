@@ -2,62 +2,44 @@
 CONDITIONAL LINKS
 // Replace normal Outskirts gate with SWExit gate
 Shuqing : GATE_LF_SU : LF_A14 : LF_shuqpath2
-Shuqing : LF_shuqpath2 : 1 : GATE_LF_SU
+Shuqing : LF_shuqpath2 : 2 : GATE_LF_SU
 
 // 4/12/26: ok so the mod got updated???????? and the old gate entrance got swapped????????
 Shuqing : LF_B05 : GATE_LF_RWS : DISCONNECTED
 Shuqing : GATE_LF_RWS : LF_B05 : LF_A14
 Shuqing : LF_A14 : GATE_LF_SU : GATE_LF_RWS
 
-
-Shuqing : HIDEROOM : GATE_SI_LF
-Shuqing : HIDEROOM : LF_C05
-Shuqing : HIDEROOM : LF_A07
-Shuqing : LF_F02 : LF_A07 : DISCONNECTED
-Shuqing : LF_A07 : LF_F02 : DISCONNECTED
-
+// Hide connecting rooms LF_D08 and the paths toward SB and SI
 Shuqing : HIDEROOM : LF_A05
-Shuqing : LF_A05 : LF_H01 : DISCONNECTED
-Shuqing : LF_H01 : LF_A05 : DISCONNECTED
+Shuqing : HIDEROOM : LF_A05
 Shuqing : LF_A05 : LF_D08 : DISCONNECTED
 Shuqing : LF_D08 : LF_A05 : DISCONNECTED
-
-Shuqing : HIDEROOM : LF_M03
 Shuqing : LF_M03 : LF_D08 : DISCONNECTED
 Shuqing : LF_D08 : LF_M03 : DISCONNECTED
-
-Shuqing : HIDEROOM : LF_M02
-Shuqing : LF_M02 : LF_M01 : DISCONNECTED
-Shuqing : LF_M01 : LF_M02 : DISCONNECTED
-
-Shuqing : HIDEROOM : GATE_LF_SB
-Shuqing : HIDEROOM : LF_C03
+// Hide LF's side sub shelter.
 Shuqing : HIDEROOM : LF_S04
-Shuqing : GATE_LF_SB : LF_C03 : DISCONNECTED
-Shuqing : LF_C03 : GATE_LF_SB : DISCONNECTED
+Shuqing : GATE_LF_SB : LF_S04 : DISCONNECTED
+Shuqing : LF_S04 : GATE_LF_SB : DISCONNECTED
 
 
-// im tooo laaazy to recolor all the other rooms sooo... bweeh.
-Shuqing : LF_C01 : LF_B02 : DISCONNECTED
-Shuqing : LF_B02 : LF_C01 : DISCONNECTED
+// im tooo laaazy to recolor all the other rooms sooo... Remove connections!!
 Shuqing : LF_D06 : LF_D02 : DISCONNECTED
 Shuqing : LF_D02 : LF_D06 : DISCONNECTED
 
-Shuqing : HIDEROOM : LF_M04
-Shuqing : HIDEROOM : LF_M05
-Shuqing : HIDEROOM : LF_S04
-Shuqing : HIDEROOM : LF_J01
-
 //Shuqing special path...
+Shuqing : LF_C01 : LF_B02 : DISCONNECTED
+Shuqing : LF_B02 : LF_C01 : LF_shuqpath2
+Shuqing : LF_shuqpath2 : 1 : LF_B02
+Shuqing : LF_C01 : 1 : LF_shuqpath2
+Shuqing : LF_shuqpath2 : 3 : LF_C01
+
+
 Shuqing : LF_D06 : LF_D09 : LF_D09SHUQ
 Shuqing : LF_D09 : LF_D06 : DISCONNECTED
 Shuqing : LF_D09SHUQ : 1 : LF_D06
 Shuqing : LF_D07 : LF_D09 : LF_D09SHUQ
 Shuqing : LF_D09 : LF_D07 : DISCONNECTED
 Shuqing : LF_D09SHUQ : 2 : LF_D07
-
-Shuqing : LF_C01 : 1 : LF_shuqpath2
-Shuqing : LF_shuqpath2 : 2 : LF_C01
 
 Shuqing : HIDEROOM : LF_D09
 Shuqing : EXCLUSIVEROOM : LF_D09SHUQ
@@ -72,7 +54,7 @@ END CONDITIONAL LINKS
 ROOMS
 LF_D09SHUQ : LF_SHUQPATH1, DISCONNECTED, DISCONNECTED
 LF_SHUQPATH1 : LF_shuqpath2, LF_D09SHUQ
-LF_shuqpath2 : LF_cable1, DISCONNECTED, LF_SHUQPATH1, DISCONNECTED
+LF_shuqpath2 : DISCONNECTED, LF_cable1, DISCONNECTED, LF_SHUQPATH1, DISCONNECTED
 
 LF_S10 : LF_cable0 : SHELTER
 GATE_RWS_LF : DISCONNECTED, LF_cable0 : GATE

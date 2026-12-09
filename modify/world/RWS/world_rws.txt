@@ -21,8 +21,8 @@ Shuqing : rws_riv7 : rws_SA12 : rws_riv6
 Shuqing : rws_SA12 : rws_riv7 : DISCONNECTED
 
 // make the ending rooms harder
-Shuqing : rws_riv21 : rws_riv20 : DISCONNECTED
-Shuqing : rws_riv20 : rws_riv21 : DISCONNECTED
+Shuqing : RWS_riv21 : RWS_riv20 : DISCONNECTED
+Shuqing : RWS_riv20 : RWS_riv21 : DISCONNECTED
 
 // ending rooms!
 Shuqing : HIDEROOM : RWS_emhillshelt3
