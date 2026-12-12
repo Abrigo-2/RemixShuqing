@@ -1,0 +1,140 @@
+{"frames": {
+
+"TheDevLizardEyes0.0.png":
+{
+	"frame": {"x":0,"y":0,"w":30,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":2,"y":8,"w":30,"h":60},
+	"sourceSize": {"w":30,"h":60}
+},
+"TheDevLizardEyes0.1.png":
+{
+	"frame": {"x":30,"y":0,"w":30,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":2,"y":8,"w":30,"h":60},
+	"sourceSize": {"w":30,"h":60}
+},
+"TheDevLizardEyes0.2.png":
+{
+	"frame": {"x":60,"y":0,"w":30,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":8,"w":30,"h":60},
+	"sourceSize": {"w":30,"h":60}
+},
+"TheDevLizardEyes0.3.png":
+{
+	"frame": {"x":90,"y":0,"w":30,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":8,"w":30,"h":60},
+	"sourceSize": {"w":30,"h":60}
+},
+"TheDevLizardEyes1.0.png":
+{
+	"frame": {"x":0,"y":60,"w":30,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":8,"w":30,"h":60},
+	"sourceSize": {"w":30,"h":60}
+},
+"TheDevLizardEyes1.1.png":
+{
+	"frame": {"x":30,"y":60,"w":30,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":8,"w":30,"h":60},
+	"sourceSize": {"w":30,"h":60}
+},
+"TheDevLizardEyes1.2.png":
+{
+	"frame": {"x":60,"y":60,"w":30,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":8,"w":30,"h":60},
+	"sourceSize": {"w":30,"h":60}
+},
+"TheDevLizardEyes1.3.png":
+{
+	"frame": {"x":90,"y":60,"w":30,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":8,"w":30,"h":60},
+	"sourceSize": {"w":30,"h":60}
+},
+"TheDevLizardEyes2.0.png":
+{
+	"frame": {"x":0,"y":120,"w":30,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":5,"w":30,"h":60},
+	"sourceSize": {"w":30,"h":60}
+},
+"TheDevLizardEyes2.1.png":
+{
+	"frame": {"x":30,"y":120,"w":30,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":4,"w":30,"h":60},
+	"sourceSize": {"w":30,"h":60}
+},
+"TheDevLizardEyes2.2.png":
+{
+	"frame": {"x":60,"y":120,"w":30,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":8,"w":30,"h":60},
+	"sourceSize": {"w":30,"h":60}
+},
+"TheDevLizardEyes2.3.png":
+{
+	"frame": {"x":90,"y":120,"w":30,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":8,"w":30,"h":60},
+	"sourceSize": {"w":30,"h":60}
+},
+"TheDevLizardEyes3.0.png":
+{
+	"frame": {"x":0,"y":180,"w":30,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":6,"w":30,"h":60},
+	"sourceSize": {"w":30,"h":60}
+},
+"TheDevLizardEyes3.1.png":
+{
+	"frame": {"x":30,"y":180,"w":30,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":6,"w":30,"h":60},
+	"sourceSize": {"w":30,"h":60}
+},
+"TheDevLizardEyes3.2.png":
+{
+	"frame": {"x":60,"y":180,"w":30,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":6,"w":30,"h":60},
+	"sourceSize": {"w":30,"h":60}
+},
+"TheDevLizardEyes3.3.png":
+{
+	"frame": {"x":90,"y":180,"w":30,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":6,"w":30,"h":60},
+	"sourceSize": {"w":30,"h":60}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "res.png",
+	"format": "RGBA8888",
+	"size": {"w":120,"h":240},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:45e7b9b32913e55ae624264227bc443d:41f9f2f61bf3fc00b243a945456a83be:56d096f28b74e333539ca6a39c24e6ee$"
+}
+}
