@@ -8,4 +8,4 @@ Grime: 0
 RandomItemDensity: 0.2525363
 RandomItemSpearChance: 0.1304006
 WaterReflectionAlpha: 0
-Palette: 1
+Palette: 533

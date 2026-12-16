@@ -5,4 +5,4 @@ Clouds: 0.1883492
 RandomItemDensity: 0.4381342
 RandomItemSpearChance: 0.1845335
 WaterReflectionAlpha: 0
-FadePalette: 1, 1, 0.9666549, 0.5335939, 0.1778644, 0.02319933
+FadePalette: 533, 1, 0.9666549, 0.5335939, 0.1778644, 0.02319933

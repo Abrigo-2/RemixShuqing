@@ -4,6 +4,6 @@ CeilingDrips: 0
 RainIntensity: 0
 RumbleIntensity: 0
 Grime: 0
-Palette: 1
+Palette: 533
 FadePalette: 11, 0
 WetTerrain: OFF
