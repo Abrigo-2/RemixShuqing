@@ -3,7 +3,9 @@ DangerType: None
 CeilingDrips: 0
 RainIntensity: 0
 RumbleIntensity: 0
+Clouds: 0
 Grime: 0
+RandomItemDensity: 0.2525363
+RandomItemSpearChance: 0.1304006
+WaterReflectionAlpha: 0
 Palette: 1
-FadePalette: 11, 0
-WetTerrain: OFF

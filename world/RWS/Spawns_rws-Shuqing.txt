@@ -1,7 +1,7 @@
 OFFSCREEN : 0-Vulture-4, 0-KingVulture, 0-Scavenger-15, 0-ScavengerElite-4, 0-Cicada-10, 0-SmallNeedleWorm-10
 
 // Lizards...
-RWS_lizai : 2-TheDevLizard-{Ignorecycle}-{Mean:-0.9}
+RWS_lizai : 2-TheDevLizard-{Ignorecycle}-{Mean:-1.0}
 
 RWS_train6 : 3-BlueLizard-{Mean:-0.3} 
 RWS_train6 : 4-ZoopLizard

@@ -7,4 +7,5 @@ Clouds: 0
 Grime: 0
 Palette: 1
 FadePalette: 0, 0.3369565
+RoomSpecificScriptActive: ON
 WetTerrain: OFF
