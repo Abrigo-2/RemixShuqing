@@ -6,6 +6,5 @@ RumbleIntensity: 0
 Clouds: 0
 Grime: 0
 Palette: 533
-FadePalette: 0, 0.3369565
-RoomSpecificScriptActive: ON
+FadePalette: 0, 0.1778647
 WetTerrain: OFF

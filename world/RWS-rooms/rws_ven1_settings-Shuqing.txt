@@ -1,0 +1,7 @@
+Template: NONE
+Palette: 0
+EffectColorB: 6
+PlacedObjects: CustomDecal><580.3092><19.69104><-7~49~54~84~66~23~-535~2~0~0.06521739~0~scavmark arrow~0.6086956~0.1195652~0.2173913~0.1195652~0.4347826~0.1195652~0.3152174~0.1195652, 
+AmbientSounds: OMNI><AM_ENV-SubTerr.ogg><754.878><449.7577><0.5><1, OMNI><AM_ENV-Outside.ogg><752.8643><511.3906><0.6082658><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>Inside Wall<eA>vol<eB>0.3<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>698.7896<tB>215.388<tA>fireChance<tB>1<tA>entrance<tB>1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>726.302<tB>119.4912<tA>handlePos<tB>-76.62<tB>-51.71887, 
+FadePalette: 10, 0.7114586

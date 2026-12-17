@@ -15,6 +15,6 @@ RandomItemDensity: 0.5
 RandomItemSpearChance: 0.2
 WaterReflectionAlpha: 1
 Palette: 19
-EffectColorA: 0
+EffectColorA: 7
 EffectColorB: 9
 AmbientSounds: OMNI><AM_ENV-Outside.ogg><832.6161><651.1486><0.4673913><0.9021739, OMNI><AM_ENV-LightWind.ogg><647.7><652.4999><0.4130435><0.6869565, 

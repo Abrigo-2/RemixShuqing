@@ -1,3 +1,4 @@
+Template: lf_settingstemplate_noneShuqing
 CeilingDrips: 0.5927987
 WaveSpeed: 0.4995111
 Clouds: 0

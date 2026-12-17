@@ -1,4 +1,4 @@
-Template: NONE
+Template: lf_settingstemplate_noneShuqing
 Grime: 0.09782609
 BkgDroneVolume: 0.2569565
 Palette: 19

@@ -15,6 +15,7 @@ RandomItemDensity: 0.5
 RandomItemSpearChance: 0.2
 WaterReflectionAlpha: 1
 Palette: 19
+EffectColorA: 7
 EffectColorB: 9
 FadePalette: 11, 0.16, 0.16, 0.16, 0.16, 0.16
 Effects: Flies-0.2065217-0-0, Fog-0.2608696-6-142, 

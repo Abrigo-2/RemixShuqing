@@ -1,0 +1,2 @@
+Effects: LightBurn-0.1521739-13-61, Desaturation-0.4456522-325-211, Darkness-0.2282609-218-83,
+FadePalette: 29, 0.25

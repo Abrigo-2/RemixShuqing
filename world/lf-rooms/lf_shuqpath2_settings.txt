@@ -1,2 +1,5 @@
+RandomItemDensity: 0.5543478
+RandomItemSpearChance: 0
 WaterReflectionAlpha: 0.2065217
+PlacedObjects: DangleFruit><785.9404><650.5591><0~0~8~10, DangleFruit><499.1821><1231.083><0~0~7~8, DangleFruit><464.8799><1253.348><0~0~6~7, 
 FadePalette: 11, 0, 0.1326087, 0.1326087, 0.273913, 0.3391304

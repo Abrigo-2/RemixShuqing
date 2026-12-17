@@ -1,0 +1,2 @@
+EffectColorA: 7
+EffectColorB: 9

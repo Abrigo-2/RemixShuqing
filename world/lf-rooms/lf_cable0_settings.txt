@@ -9,3 +9,4 @@ RandomItemDensity: 0.2525363
 RandomItemSpearChance: 0.1304006
 WaterReflectionAlpha: 0
 Palette: 533
+PlacedObjects: SeedCob><2313.375><167.0942><32~121~17~50, DeadSeedCob><2256.836><168.8859><, 
