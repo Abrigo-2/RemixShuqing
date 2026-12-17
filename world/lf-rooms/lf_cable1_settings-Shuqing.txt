@@ -1,0 +1,14 @@
+Template: NONE
+DangerType: Rain
+RainIntensity: 0.42774
+RumbleIntensity: 0.7757359
+Clouds: 0.1448709
+Grime: 0.2608696
+RandomItemDensity: 0.4381342
+RandomItemSpearChance: 0.1845335
+WaterReflectionAlpha: 0
+Palette: 19
+EffectColorA: 7
+EffectColorB: 9
+Effects: Flies-0.2282609-20-20, BulletRainFlux-0.3152174-267-165, 
+FadePalette: 533, 1, 0.9666549, 0.5335939, 0.1778644, 0.02319933

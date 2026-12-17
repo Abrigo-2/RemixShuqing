@@ -17,5 +17,5 @@ WaterReflectionAlpha: 1
 Palette: 19
 EffectColorA: 7
 EffectColorB: 9
-FadePalette: 11, 0.35, 0.35, 0.35, 0.35, 0.35, 0.35
-Effects: Flies-0.1195652-0-0, 
+FadePalette: 29, 0.35, 0.35, 0.35, 0.35, 0.35, 0.35
+Effects: Flies-0.1195652-0-0, LightBurn-0.1021739-13-61, Desaturation-0.4456522-325-211, Darkness-0.2282609-218-83,
