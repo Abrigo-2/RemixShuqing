@@ -1,0 +1,8 @@
+Template: NONE
+Palette: 19
+EffectColorA: 7
+EffectColorB: 9
+Effects: Desaturation-0.3152174-20-20, Darkness-0.173913-218-105, LightBurn-0.06521739-303-36, 
+PlacedObjects: LightBeam><743.8307><70.22386><-334.3855~708.0596~2216.351~720.1543~2535.796~3.557281~0~0~0.07520396~0~0~1~None~0~0, DeadSeedCob><1014.044><279.3145><, DeadSeedCob><340.7701><255.6822><, DeadSeedCob><390.7346><250.9124><, SporePlant><337.7845><521.5563><0~0~7~10, SporePlant><295.9268><492.2734><0~0~7~10, SporePlant><1551.022><389.8205><0~0~7~10, SporePlant><1500.164><449.5753><0~0~7~10, SporePlant><1622.821><517.1281><0~0~7~10, 
+AmbientSounds: OMNI><AM_ENV-CityTone.ogg><739.2077><563.2708><0.5><1, OMNI><AM_ENV-Outside.ogg><733.3381><475.2351><0.6933308><1, OMNI><AM_ENV-LightWind.ogg><746.3085><388.678><0.2834692><1, 
+FadePalette: 11, 0.1489926, 0.260609, 0.2603941

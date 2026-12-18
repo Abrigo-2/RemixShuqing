@@ -1,0 +1,6 @@
+Template: NONE
+EffectColorA: 6
+EffectColorB: 13
+Effects: Darkness-0.4405796-20-20, Desaturation-0.5394815-218-119, 
+AmbientSounds: OMNI><AM_IND-Midsex01.ogg><761.431><162.2051><0.5><1, 
+FadePalette: 17, 0.4039404

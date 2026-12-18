@@ -1,0 +1,7 @@
+Template: NONE
+Grime: 0.1210709
+Palette: 11
+EffectColorA: 7
+EffectColorB: 9
+Effects: Darkness-0.1782655-20-20,  Desaturation-0-322.1542-211, Desaturation-0.4949271-227.7854-86.17777, 
+FadePalette: 28, 0.7954597

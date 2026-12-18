@@ -1,0 +1,8 @@
+Template: NONE
+Palette: 11
+EffectColorA: 7
+EffectColorB: 9
+Effects: Darkness-0.3385869-20-20, Desaturation-0.6059445-171-111, 
+PlacedObjects: LightSource><432.6626><75.97025><0.1880095~Environment~-124.5052~228.0625~50~86.60254~1~0~None~0~0, LightSource><1341.169><452.2936><0.3890733~Environment~-227.6667~180.3948~50~86.60254~1~0~None~0~0, 
+AmbientSounds: OMNI><AM_ENV-CityTone.ogg><724.7675><566.3588><0.5><1, 
+FadePalette: 28, 0.5051968, 0.5097938

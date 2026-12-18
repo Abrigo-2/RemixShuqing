@@ -1,0 +1,8 @@
+Template: NONE
+Palette: 19
+EffectColorA: 7
+EffectColorB: 9
+Effects: Darkness-0.4085869-20-20, Desaturation-0.3043478-171-111, 
+PlacedObjects: LightSource><238.8711><2671.699><0.4818726~Environment~172.8844~52.33228~50~86.60254~1~0~None~0~0, LightSource><510.7889><1990.043><0.4896061~Environment~-203.4771~111.3833~50~86.60254~1~0~None~0~0, LightSource><373.8862><445.9197><1~Environment~-103.1615~119.9209~50~86.60254~1~0~None~0~0, 
+AmbientSounds: OMNI><AM_IND-Midsex01.ogg><695.6444><162.3985><0.5><1, 
+FadePalette: 16, 0.2010644, 0.3789286, 0.4562612, 0.4871944
