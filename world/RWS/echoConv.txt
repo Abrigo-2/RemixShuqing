@@ -1,0 +1,19 @@
+(X-Red)You stare up at the remains of my tower.
+
+(X-Red)You stare up, and up, and up and up and up and up and up<LINE>and up and up and up and up and up and up. Up it goes.
+
+(X-Red)Frankly, you don't have a reason to be here. Or do you now?
+
+(X-Red,Shuqing)You little things would be better off running amok<LINE>at the praires, picking up your cute little berries... 
+
+(X-Red,Shuqing)...and leaving the towers to those who respect them.
+
+(X-Red)You little things would be better off running amok at the praires east,<LINE>and leaving the towers to those who respect them.
+
+(Red)What brings you here, you sick little thing?
+
+(Red)You look like a wind could topple you over. You weren't meant<LINE>to stray off so far from the beaten path.
+
+(Red)Yet here you are, wandering among my tower.
+
+(Red)A melancholic spirit cannot catch a break with you lot.

@@ -1,0 +1,3 @@
+[MERGE]
+PlacedObjects: EEGhostSpot><916.8358><682.9307><,
+[ENDMERGE]

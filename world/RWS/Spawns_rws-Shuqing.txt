@@ -90,11 +90,12 @@ RWS_AU56 : 2-ZoopLizard-{Ignorecycle}
 RWS_AU56 : 3-ZoopLizard-{Ignorecycle} 
 RWS_AU59 : 4-ZoopLizard-2-{Ignorecycle} 
 RWS_AU59 : 5-ZoopLizard-4-{Ignorecycle} 
+RWS_AU61 : 2-ZoopLizard-2-{Ignorecycle} 
+RWS_AU61 : 5-BlueLizard
+
 RWS_AU66 : 4-CyanLizard
 RWS_AU66 : 6-SpitLizard-2
 RWS_AU57 : 5-WhiteLizard
-RWS_AU61 : 2-YellowLizard-4
-RWS_AU61 : 5-WhiteLizard
 RWS_AU65 : 2-YellowLizard-2
 RWS_AU65 : 5-YellowLizard-3
 

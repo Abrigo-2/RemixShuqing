@@ -1,0 +1,7 @@
+priming : false
+size : 0.75
+minkarma : 1
+radius : 0.25
+echosong : Other Star
+room : RWS_AU62
+defaultflip : 1
