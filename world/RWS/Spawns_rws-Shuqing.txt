@@ -1,7 +1,7 @@
 OFFSCREEN : 0-Vulture-4, 0-KingVulture, 0-Scavenger-15, 0-ScavengerElite-4, 0-Cicada-10, 0-SmallNeedleWorm-10
 
 // Lizards...
-RWS_lizai : 2-TheDevLizard-{Ignorecycle}-{Mean:-1.0}
+RWS_lizai : 2-TheDevLizard-{Ignorecycle}
 
 RWS_train6 : 3-BlueLizard-{Mean:-0.3} 
 RWS_train6 : 4-ZoopLizard
@@ -86,12 +86,14 @@ RWS_AU41 : 2-CyanLizard
 RWS_AU42 : 2-ZoopLizard
 RWS_AU50 : 3-ZoopLizard
 RWS_AU50 : 4-SpitLizard
-RWS_AU56 : 2-ZoopLizard-{Ignorecycle} 
-RWS_AU56 : 3-ZoopLizard-{Ignorecycle} 
-RWS_AU59 : 4-ZoopLizard-2-{Ignorecycle} 
-RWS_AU59 : 5-ZoopLizard-4-{Ignorecycle} 
-RWS_AU61 : 2-ZoopLizard-2-{Ignorecycle} 
-RWS_AU61 : 5-BlueLizard
+RWS_AU56 : 2-ZoopLizard-{Ignorecycle}-{Winter}
+RWS_AU56 : 3-ZoopLizard-{Ignorecycle}-{Winter}
+RWS_AU58 : 2-ZoopLizard-{Winter}, 2-BlueLizard-2-{Winter} 
+RWS_AU59 : 4-ZoopLizard-2-{Ignorecycle}-{Winter}
+RWS_AU59 : 5-ZoopLizard-4-{Ignorecycle}-{Winter}
+RWS_AU60 : 5-ZoopLizard-4-{Ignorecycle}
+RWS_AU61 : 2-ZoopLizard-2-{Ignorecycle}-{Winter}
+RWS_AU61 : 5-BlueLizard-{Winter}
 
 RWS_AU66 : 4-CyanLizard
 RWS_AU66 : 6-SpitLizard-2
@@ -132,9 +134,9 @@ RWS_riv8 : 3-ZoopLizard-2
 RWS_riv16 : 8-WhiteLizard
 RWS_riv14 : 4-ZoopLizard
 RWS_riv17 : 5-CyanLizard
-RWS_riv10 : 2-SpitLizard-2-{Mean:0.3}, CyanLizard-2
-RWS_riv10 : 3-SpitLizard-2-{Mean:0.8}, CyanLizard
-RWS_riv10 : 4-SpitLizard-2-{Mean:0.8}, CyanLizard-{Mean:0.3}
+RWS_riv10 : 3-SpitLizard-2-{Mean:0.3}
+RWS_riv10 : 2-SpitLizard-2-{Mean:0.8}, 2-CyanLizard-2
+RWS_riv10 : 4-SpitLizard-2-{Mean:0.8}, 4-RedLizard
 
 
 // Other critters...
@@ -246,7 +248,6 @@ RWS_AU55 : 3-Scavenger-2
 RWS_AU57 : 2-BigNeedleWorm-2
 RWS_AU57 : 4-SmallNeedleWorm-3
 RWS_AU57 : 6-Cicada-2
-RWS_AU58 : 2-BigNeedleWorm, 2-SmallNeedleWorm-2
 RWS_AU65 : 3-SmallCentipede-{AlternateForm}
 RWS_AU67 : 3-SmallCentipede-{AlternateForm}-3
 RWS_AU68 : 2-SmallCentipede-{AlternateForm}-3
