@@ -1,0 +1,30 @@
+[h1]Shuqing Remix![/h1]
+Adds some quality of life tweaks and story changes to the Shuqing campaign! 
+
+Hold the [b]JUMP[/b] button and the [b]directional keys[/b] to charge up a boost. You can then chain further boosts by pressing [b]JUMP[/b] before landing or upon grabbing poles.
+
+[code]For easier boost chains, disable [b]Legacy ~ Wallpouncing[/b] over at Rain World Remix's config menu.[/code]
+
+[hr][/hr]
+[h2]Main Changes[/h2]
+[list]
+[*] [b]Shuqing's slugcat properties have been remixed![/b] They need more food and have been made omnivorous, still leaning toward carnivorous. 
+[*] [b]Boosts are easier to chain[/b] upon colliding against the floor or walls. Plus, boosts can now be chained after exiting certain body states. Other tweaks have been added to the remix menu.
+[*] [b]In-game tutorials[/b] for the Shuqing's mechanics have been added to several rooms!
+[*] [b]A custom worldstate![/b] Farm Arrays is disconnected from (almost) all regions, and most spawns have been replaced with more agile, jumpy creatures.
+[*] Farm Arrays connects with the modded region "Southwest Exit"! The region has plenty of open-stretches, which are easier to travel as Shuqing.
+[*] [b]Extra threat theme variations[/b] for Southwest Exit's subregions! Specifically for "OutherOutskirts", "Ancient Channel Caves", "Column of Spiritualism" and "Other Side of Lake".
+[*] [b]An Alt ending for the Shuqing![/b] Make sure to explore the eastern side of the Southwest Exit.
+[/list]
+
+[hr][/hr]
+[h2]Credits[/h2]
+[list]
+[*] [b]"无悔的正义"[/b] for the original Shuqing mod, which includes: Game mechanics, character art and character designs.
+[*] [b]"yeremail"[/b] for Column of Spiritualism's threat theme.
+[*] [b]"echo-ify"[/b] on Github for the Fisobs' lizard template.
+[*] New Shuqing's title card art, "OutherOutskirts", "Ancient Channel Caves" and "Other Side of Lake" threat theme variations, and (spoilers for ending)
+[spoiler]sprites and code for the little dude at the broken gate room[/spoiler] made by [b]me[/b]!
+[/list]
+
+The whole mod's source code [url=github.com/Abrigo-2/RemixShuqing]is available on Github[/url].
