@@ -1,36 +1,26 @@
 {
-	"id": "Shuqing",
-	"name": "The Shuqing",
-	"description": "Searching for the lost happiness, searching for your loved ones together...",
+	"id": "ShuqingData",
+	"name": "",
+	"description": "",
 	"features": {
-		"start_room": [ "LF_S03" ],
+		"start_room": [ "LF_S04" ],
 		"custom_colors": [
 			{
 				"name": "Body",
-				"story": "171717"
+				"story": "0e0e0e"
 			},
 			{
 				"name": "Eyes",
-				"story": "04FDDD",
+				"story": "ffffff",
 				"arena": ["FFFFFF","FFDC63","FF5353","7F37DB"]
 			},
 			{
-				"name": "Spot",
-				"story": "04FDDD",
-				"arena": ["FFFFFF","FFDC63","FF5353","7F37DB"]
+				"name": "Blood",
+				"story": "ab0000",
+				"arena": ["f00000","ab0000","af0000","bf0000"]
 			}
 		],
-		"alignments": {
-		 	"Lizards": { "like": 0.25},
-		 	"Scavengers": { "like": 0.5}
-		},
 		
-		"the_mark": true,
-		"select_menu_scene": "slugcat_Shuqing",
-		"select_menu_scene_ascended": "ghost_Shuqing",
-		"sleep_scene": "sleep_Shuqing",
-		"title_card": "Title_Card_Shuqing",
-
 
 		"has_dreams": false,
 		"world_state": ["Shuqing", "White"],
@@ -58,7 +48,7 @@
 			}
 		},
 
-		"throw_skill": 1.1,
+		"throw_skill": [1,1],
 		"can_maul": true,
 		"maul_damage": 0.66,
 
