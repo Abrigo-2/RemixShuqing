@@ -20,7 +20,7 @@ Hold the [b]JUMP[/b] button and the [b]directional keys[/b] to charge up a boost
 [hr][/hr]
 [h2]Credits[/h2]
 [list]
-[*] [b]"无悔的正义"[/b] for the original Shuqing mod, which includes: Game mechanics, character art and character designs.
+[*] [b]"无悔的正义"[/b] for the original Shuqing mod, and [b]"因烛 ✦ Inember"[/b] for the Shuqing character!
 [*] [b]"yeremail"[/b] for Column of Spiritualism's threat theme.
 [*] [b]"echo-ify"[/b] on Github for the Fisobs' lizard template.
 [*] New Shuqing's title card art, "OutherOutskirts", "Ancient Channel Caves" and "Other Side of Lake" threat theme variations, and (spoilers for ending)
