@@ -4,6 +4,7 @@ RumbleIntensity: 1
 Clouds: 0
 Grime: 0.4021739
 BkgDroneVolume: 0
+RandomItemSpearChance: 0.3086956
 Palette: 19
 EffectColorB: 9
 Effects: Darkness-0.1348165-8-66, 
