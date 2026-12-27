@@ -31,8 +31,8 @@
 		"karma_cap":6,
 
 		"auto_grab_batflies":true,
-		"food_min": 7,
-		"food_max": 8,
+		"food_min": 6,
+		"food_max": 7,
 		"diet": {
 			"base": "Artificer",
 
